@@ -16,7 +16,9 @@ const appNames={calendar:['Takvim','Calendar'],photos:['Fotoğraflar','Photos'],
 const contactApps=createContactApps({t,escapeHTML:esc});
 const label=id=>(appNames[id]||[id,id])[language==='tr'?0:1];
 const homeApps=['calendar','photos','files','notes','contacts','clock','settings','shortcuts','github','linkedin','cv'];
-const photos=[{id:'pati',src:'assets/pati-cepte.png',title:'Pati Cepte'},{id:'mazi',src:'assets/mazi-sandigi.png',title:'Mazi Sandığı'},{id:'patch',src:'assets/patch-atlas.png',title:'Patch Atlas'}];
+const photos = projects
+ .filter(project => project.image)
+ .map(project => ({id: project.id, src: 'assets/' + project.image, title: project.name}));
 let route=null,stack=[],recentApps=[],projectFilter='all',projectQuery='',filesMode='grid',photoIndex=null,noteIndex=null,calendarOffset=0,selectedDay=null;
 let locked=true,toastTimer,clockTimer,stopwatchRunning=false,stopwatchStart=0,stopwatchElapsed=0,timerRunning=false,timerEnd=0,timerRemaining=300;
 let homeEditing=false,homeHold=null,assistiveTouch=null;

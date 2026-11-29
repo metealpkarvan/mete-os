@@ -127,6 +127,16 @@ function settingsHTML() {
 
 const renderers = {home:homeHTML,projects:projectsHTML,about:aboutHTML,notes:notesHTML,phone:()=>contactApps.phoneHTML(contactPages.phone),contacts:()=>contactApps.contactsHTML(contactPages.contacts),contact:contactHTML,settings:settingsHTML};
 
+function renderFeaturedWidget() {
+  const project = featuredProjects[0];
+  const widget = $('#desktop-project-widget');
+  const artwork = project?.image || project?.badge;
+  widget.hidden = !artwork;
+  if (!artwork) return;
+  widget.dataset.project = project.id;
+  widget.innerHTML = `<img src="assets/${artwork}" alt="" decoding="async"><span>${project.name}</span>`;
+}
+
 function renderDock() {
  const artwork={home:'site-icon-192.png',projects:'folder.png',about:'contacts.jpg',notes:'notes.jpg',phone:'phone.jpg',contacts:'contacts.jpg',contact:'mail.jpg',settings:'settings.png',github:'github.jpg',linkedin:'linkedin.jpg'};
  $('#dock').innerHTML=['home','projects','notes','phone','contacts','contact','divider','github','linkedin','settings'].map(id=>{
@@ -257,7 +267,7 @@ function setLanguage(value) {
   $('#spotlight-input').setAttribute('aria-label',t('Masaüstünde ara','Search desktop'));
   windows.forEach((win,id)=>{renderWindow(id);$('#title-'+id,win).innerHTML=`${icon(appInfo(id).icon)}${appInfo(id).label}`;const labels={close:t('Pencereyi kapat','Close window'),minimize:t('Pencereyi küçült','Minimize window'),maximize:t('Pencereyi büyüt','Maximize window')};$$('[data-window-action]',win).forEach(b=>b.setAttribute('aria-label',labels[b.dataset.windowAction]));$('.window-status',win).innerHTML=`<span>${icon(appInfo(id).icon)}<span>${t('Mete’nin kişisel alanı','Mete’s personal space')}</span></span><span><i class="status-dot"></i>${t('Merakla üretildi.','Made with curiosity.')}</span>`;$('[data-search-trigger]',win).setAttribute('aria-label',t('Ara','Search'));});
   $('.current-app').textContent=appInfo(activeApp).label;
-  renderDock();updateClock();applyAppearance();
+  renderDock();renderFeaturedWidget();updateClock();applyAppearance();
   if($('#spotlight').open)renderSpotlight();
 }
 
