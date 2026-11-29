@@ -1,0 +1,176 @@
+{
+  "checked": "2026-10-25",
+  "assets": [
+    {
+      "name": "notes",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/b1/1c/bcb11c9d-ea61-089f-3b84-0f8911dd175d/notesCalistoga-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "publisher": "Apple",
+      "app_store": "https://apps.apple.com/us/app/notes/id1110145109?uo=4",
+      "filename": "notes.jpg"
+    },
+    {
+      "name": "files",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/df/6a/35df6a7a-b5e0-9221-4a90-1dee835fe6ca/filesCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "publisher": "Apple",
+      "app_store": "https://apps.apple.com/us/app/files/id1232058109?uo=4",
+      "filename": "files.jpg"
+    },
+    {
+      "name": "contacts",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/00/f5/db00f5fc-c446-f84c-29b9-1a46bb028ca6/contactsCalistoga-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg",
+      "publisher": "Apple",
+      "app_store": "https://apps.apple.com/us/app/contacts/id1069512615?uo=4",
+      "filename": "contacts.jpg"
+    },
+    {
+      "name": "calendar",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/5a/cd/ca5acd85-c64d-f468-00f9-50fdc4819e59/calendarCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "publisher": "Apple",
+      "app_store": "https://apps.apple.com/us/app/calendar/id1108185179?uo=4",
+      "filename": "calendar.jpg"
+    },
+    {
+      "name": "clock",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/8e/d2/c08ed244-21b1-9bce-7199-2417712ae123/clockCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "publisher": "Apple",
+      "app_store": "https://apps.apple.com/us/app/clock/id1584215688?uo=4",
+      "filename": "clock.jpg"
+    },
+    {
+      "name": "mail",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/20/b2/6e20b217-8f80-9b20-136f-50ee09e2937c/mailCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "publisher": "Apple",
+      "app_store": "https://apps.apple.com/us/app/mail/id1108187098?uo=4",
+      "filename": "mail.jpg"
+    },
+    {
+      "name": "safari",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/4a/12/9b4a12c2-7ea9-9e38-4d4f-f1342b310519/safariCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "publisher": "Apple",
+      "app_store": "https://apps.apple.com/us/app/safari/id1146562112?uo=4",
+      "filename": "safari.jpg"
+    },
+    {
+      "name": "photos",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/6e/79/726e7943-4a7d-091d-3c55-1d46477cdf08/photosCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "publisher": "Apple",
+      "app_store": "https://apps.apple.com/us/app/photos/id1584215428?uo=4",
+      "filename": "photos.jpg"
+    },
+    {
+      "name": "github",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/27/2d/d2272d28-81e2-f24d-d767-2e158eca3694/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/512x512bb.jpg",
+      "publisher": "GitHub",
+      "app_store": "https://apps.apple.com/us/app/github/id1477376905?uo=4",
+      "filename": "github.jpg"
+    },
+    {
+      "name": "linkedin",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/1f/72/5d1f7261-47b9-65c7-a585-ddf4f0ecd0ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "publisher": "LinkedIn Corporation",
+      "app_store": "https://apps.apple.com/us/app/linkedin-community-network/id288429040?uo=4",
+      "filename": "linkedin.jpg"
+    },
+    {
+      "name": "settings",
+      "source": "https://ipcdn-web.apple.com/assets/v2/web/e88ca2bb-70b6-4ce4-9848-92772aff7bb9",
+      "publisher": "Apple",
+      "filename": "settings.png"
+    },
+    {
+      "name": "phone",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/68/84/a36884f9-3c1d-7424-aa64-eb9523b99c33/phoneCalistoga-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "publisher": "Apple",
+      "app_store": "https://apps.apple.com/us/app/phone/id1146562108?uo=4",
+      "filename": "phone.jpg"
+    },
+    {
+      "name": "shortcuts",
+      "source": "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/3e/52/07/3e520776-0908-893c-2248-6c9d29a03cc7/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-7.png/512x512bb.jpg",
+      "publisher": "Apple",
+      "app_store": "https://apps.apple.com/us/app/shortcuts/id915249334?uo=4",
+      "filename": "shortcuts.jpg"
+    },
+    {
+      "name": "messages",
+      "source": "https://www.apple.com/v/os/g/images/shared/improvements/performance__dzd4tapk2suq_large_2x.jpg",
+      "publisher": "Apple",
+      "usage": "Original Messages icon displayed as an image sprite; artwork is not redrawn."
+    },
+    {
+      "name": "finder",
+      "filename": "finder.png",
+      "publisher": "Apple",
+      "source": "/System/Library/CoreServices/Finder.app/Contents/Resources/Finder.icns",
+      "method": "sips PNG export from the installed macOS system resource; not claimed to be a macOS 27-specific export"
+    },
+    {
+      "name": "folder",
+      "filename": "folder.png",
+      "publisher": "Apple",
+      "source": "/System/Library/CoreServices/CoreTypes.bundle/Contents/Resources/GenericFolderIcon.icns",
+      "method": "sips PNG export from the installed macOS system resource"
+    },
+    {
+      "name": "apple.logo",
+      "filename": "symbols/apple.logo.png",
+      "publisher": "Apple",
+      "source": "SF Symbols apple.logo via AppKit NSImage(systemSymbolName:accessibilityDescription:)",
+      "method": "96px transparent PNG mask; avoids relying on an Apple-only private-use font glyph on Windows/Linux"
+    },
+    {
+      "name": "circle.grid.3x3.fill",
+      "filename": "symbols/circle.grid.3x3.fill.png",
+      "publisher": "Apple",
+      "source": "SF Symbols via AppKit NSImage(systemSymbolName:accessibilityDescription:)",
+      "method": "96px transparent PNG mask exported on 2026-10-29"
+    },
+    {
+      "name": "delete.left.fill",
+      "filename": "symbols/delete.left.fill.png",
+      "publisher": "Apple",
+      "source": "SF Symbols via AppKit NSImage(systemSymbolName:accessibilityDescription:)",
+      "method": "96px transparent PNG mask exported on 2026-10-29"
+    },
+    {
+      "name": "settings-ios27-light",
+      "filename": "settings-ios27-light.png",
+      "publisher": "Apple",
+      "source": "https://www.sketch.com/s/04c24d8b-38fb-4afb-8836-36617e022f02/f/2C71C67D-0923-46BB-86FA-472280F38F42",
+      "reference": "https://developer.apple.com/design/resources/",
+      "method": "Unmodified 132 × 132 transparent PNG from the official iOS 27 UI Kit rendered artwork; Default appearance. Preserves the original gear, glass shading and alpha mask.",
+      "checked": "2026-10-30"
+    },
+    {
+      "name": "settings-ios27-dark",
+      "filename": "settings-ios27-dark.png",
+      "publisher": "Apple",
+      "source": "https://www.sketch.com/s/04c24d8b-38fb-4afb-8836-36617e022f02/f/81199F26-1C6B-4C75-A915-22B6A3D21FD7",
+      "reference": "https://developer.apple.com/design/resources/",
+      "method": "Unmodified 132 × 132 transparent PNG from the official iOS 27 UI Kit rendered artwork; Dark appearance. Preserves the original gear, glass shading and alpha mask.",
+      "checked": "2026-10-30"
+    }
+  ],
+  "references": [
+    "https://www.apple.com/os/ios/",
+    "https://developer.apple.com/design/resources/",
+    "https://www.sketch.com/s/04c24d8b-38fb-4afb-8836-36617e022f02",
+    "https://support.apple.com/en-ie/guide/iphone/iph079e1fe9d/ios"
+  ],
+  "wallpapers": {
+    "light": "https://media.idownloadblog.com/wp-content/uploads/2026/06/iOS-27-wallpaper-Brown.jpg",
+    "dark": "https://media.idownloadblog.com/wp-content/uploads/2026/06/iOS-27-wallpaper-Dark-Brown.jpg",
+    "source_page": "https://www.idownloadblog.com/2026/06/10/ios-27-wallpapers/"
+  },
+  "system_symbols": {
+    "source": "Apple SF Symbols via NSImage(systemSymbolName:), exported from the host AppKit framework",
+    "format": "96 px transparent PNG masks",
+    "reference": "https://developer.apple.com/sf-symbols/"
+  },
+  "design_kit": {
+    "source": "https://www.sketch.com/s/04c24d8b-38fb-4afb-8836-36617e022f02",
+    "version": "Apple iOS 27 UI Kit assets, 2026-09-22 v24",
+    "usage": "Visual reference for spacing, controls and navigation. No screenshots are substituted for working UI."
+  },
+  "desktop_added": "2026-10-26"
+}

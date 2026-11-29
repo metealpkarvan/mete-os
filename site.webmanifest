@@ -1,0 +1,29 @@
+{
+  "id": "./",
+  "name": "Mete Alp Karvan",
+  "short_name": "Mete",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "background_color": "#5c4438",
+  "theme_color": "#5c4438",
+  "icons": [
+    {
+      "src": "assets/site-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/site-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
