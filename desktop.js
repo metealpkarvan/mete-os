@@ -254,7 +254,7 @@ function applyAppearance() {
   document.body.dataset.theme=theme;document.documentElement.style.setProperty('--glass-alpha',String(.38+Number(readSetting('glass','42'))*.004));
   $('#theme-toggle').innerHTML=icon(theme==='dark'?'moon':'sun');
   $('#theme-toggle').setAttribute('aria-label',theme==='dark'?t('Gündüz görünümünü aç','Switch to day mode'):t('Gece görünümünü aç','Switch to night mode'));
-  $('meta[name="theme-color"]').content=theme==='dark'?'#33231b':'#5c4438';
+  $('meta[name="theme-color"]').content=theme==='dark'?'#111821':'#263547';
 }
 
 function setTheme(value) {theme=value;saveSetting('theme',theme);applyAppearance();renderWindow('settings');}

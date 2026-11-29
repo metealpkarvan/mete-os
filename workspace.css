@@ -1,10 +1,10 @@
 /* Shared materials for Mete's mobile launcher and desktop workspace. */
 :root {
-  --workspace-wallpaper: url('assets/workspace-wallpaper-warm.jpg');
-  --workspace-accent: #805037;
-  --workspace-accent-night: #e4b893;
-  --workspace-glass: rgb(55 38 29 / .6);
-  --workspace-edge: rgb(250 231 210 / .36);
+  --workspace-wallpaper: url('assets/workspace-wallpaper-steel.jpg');
+  --workspace-accent: #0068d6;
+  --workspace-accent-night: #75baff;
+  --workspace-glass: rgb(26 32 40 / .6);
+  --workspace-edge: rgb(255 255 255 / .36);
 }
 
 body[data-theme="light"] {
@@ -13,23 +13,23 @@ body[data-theme="light"] {
 
 body[data-theme="dark"] {
   --accent: var(--workspace-accent-night);
-  --accent-soft: rgb(228 184 147 / .15);
+  --accent-soft: rgb(117 186 255 / .15);
 }
 
 html[data-platform="phone"] body {
   --wallpaper: var(--workspace-wallpaper);
-  --grouped: #f5efe8;
-  --secondary: #6b5c51;
+  --grouped: #f2f2f7;
+  --secondary: #5e646d;
 }
 
 html[data-platform="phone"] body[data-theme="dark"] {
-  --surface: #28211c;
-  --grouped: #1c1612;
-  --secondary: #c3b2a5;
+  --surface: #1c1c1e;
+  --grouped: #101113;
+  --secondary: #aeb3bd;
 }
 
 .phone-wallpaper {
-  background-image: linear-gradient(180deg, #21140d48, transparent 46%, #21140d68), var(--wallpaper);
+  background-image: linear-gradient(180deg, #0c152743, transparent 46%, #0c152765), var(--wallpaper);
 }
 
 body[data-theme="dark"] .phone-wallpaper {
@@ -48,7 +48,7 @@ body[data-theme="dark"] .phone-wallpaper {
   border: 1px solid var(--workspace-edge);
   border-radius: 9px;
   background: var(--workspace-glass);
-  color: #fff6eb;
+  color: #f8fafc;
   font-size: 10px;
   font-weight: 730;
   letter-spacing: .19em;
@@ -83,9 +83,9 @@ body[data-theme="dark"] .phone-wallpaper {
 }
 
 .home-dock.glass {
-  background: color-mix(in srgb, #76513d 65%, rgba(255,255,255,var(--glass-alpha)));
+  background: rgb(244 248 255 / var(--glass-alpha));
   border-color: var(--workspace-edge);
-  box-shadow: inset 0 1px 0 #ffecd66b, 0 10px 28px #26170f3e;
+  box-shadow: inset 0 1px 0 #ffffff6b, 0 10px 28px #0d17273e;
 }
 
 .home-search {
@@ -99,12 +99,12 @@ body[data-theme="dark"] .phone-wallpaper {
 .home-search .sf { width: 13px; height: 13px; }
 
 .home-screen .app-label,
-.home-screen .widget-name { text-shadow: 0 1px 4px #24150e, 0 1px 8px #24150e; }
+.home-screen .widget-name { text-shadow: 0 1px 4px #0c1423, 0 1px 8px #0c1423; }
 
 .lock-time,
 .lock-widgets button {
-  color: #fff4e5;
-  text-shadow: 0 2px 16px #24150e85;
+  color: #f5f8fb;
+  text-shadow: 0 2px 16px #0c142385;
 }
 
 .unlock-hint {
@@ -126,7 +126,7 @@ body[data-theme="dark"] .phone-wallpaper {
   padding: max(17cqmin, calc(var(--phone-safe-top) + 44px)) 4cqmin
     max(34px, calc(var(--phone-safe-bottom) + 18px));
   overflow: hidden;
-  background: rgb(48 32 25 / .72);
+  background: rgb(22 28 38 / .72);
 }
 
 .search-screen form {
@@ -136,8 +136,8 @@ body[data-theme="dark"] .phone-wallpaper {
 }
 
 .spotlight-field {
-  background: #f9f2eb;
-  color: #6a5346;
+  background: #f5f6f8;
+  color: #565e69;
 }
 
 .spotlight-field input,
@@ -157,30 +157,42 @@ body[data-theme="dark"] .phone-wallpaper {
   scrollbar-width: thin;
 }
 
-.search-results > h2 { color: #f6ecdf; }
+.search-results > h2 { color: #f1f5fb; }
 
 .search-result-group {
-  background: #f9f2eb;
-  color: #2e2119;
+  background: #f5f6f8;
+  color: #1d2229;
 }
 
-.search-result.selected { background: #ead6c7; }
+.search-result.selected { background: #ddeaff; }
+
+body[data-theme="dark"] .spotlight-field,
+body[data-theme="dark"] .search-result-group {
+  background: #262a30;
+  color: #f3f5f8;
+}
+
+body[data-theme="dark"] .spotlight-field input { color: inherit; }
+body[data-theme="dark"] .search-result.selected { background: #294160; }
+body[data-theme="dark"] .search-result small { color: #c2c8d2; }
+body[data-theme="dark"] .search-result > .sf:last-child { color: #aeb7c5; }
+body[data-theme="dark"] .spotlight-field > button { color: #f3f5f8; }
 .search-result b { font-size: max(13px, 3.8cqmin); }
 
 .assistive-button {
   width: 46px;
   height: 46px;
   border-radius: 14px;
-  background: #533b2de8;
+  background: #282c33e8;
 }
 
 .assistive-button > span {
   width: 25px;
   height: 25px;
-  border: 4px solid #cbb9a8;
+  border: 4px solid #babfc7;
 }
 
-.assistive-menu { background: #38271ff0; }
+.assistive-menu { background: #272a2ff0; }
 .appearance-preview.dark > img { filter: brightness(.66); }
 
 @media (max-height: 560px) {
@@ -198,31 +210,36 @@ body[data-theme="dark"] .phone-wallpaper {
 /* Desktop keeps a windowed workspace with a dedicated navigation rail. */
 body[data-theme="light"] .wallpaper,
 body[data-theme="dark"] .wallpaper {
-  background-image: linear-gradient(180deg, #26190e19, #27170f55), var(--workspace-wallpaper);
+  background-image: linear-gradient(180deg, #15223519, #101b2a55), var(--workspace-wallpaper);
   background-position: center;
 }
 
 body[data-theme="dark"] .wallpaper { filter: brightness(.62); }
 
 html[data-platform="desktop"] body[data-theme="light"] {
-  --surface: #fcf9f5;
-  --panel: #f2eae1;
-  --accent-soft: #80503716;
+  --surface: #fbfbfc;
+  --panel: #eeeff2;
+  --accent-soft: #0068d616;
 }
 
 html[data-platform="desktop"] body[data-theme="dark"] {
-  --surface: #2a231e;
-  --panel: #362c25;
+  --surface: #242426;
+  --panel: #2d2e31;
 }
 
-.menubar,
-body[data-theme="dark"] .menubar {
-  background: #50392bbd;
-  color: #fff5eb;
+.menubar {
+  background: rgb(239 244 250 / .71);
+  color: #1c2530;
   text-shadow: none;
 }
 
-.menubar button:hover { background: #fff2; }
+body[data-theme="dark"] .menubar {
+  background: rgb(25 28 34 / .74);
+  color: #f6f7fa;
+}
+
+.menubar button:hover { background: #0001; }
+body[data-theme="dark"] .menubar button:hover { background: #fff2; }
 
 .menubar .brand {
   display: grid;
@@ -237,23 +254,23 @@ body[data-theme="dark"] .menubar {
   width: 21px;
   height: 21px;
   border-radius: 7px;
-  background: #f0dbc2;
-  color: #573424;
+  background: #edf0f5;
+  color: #263547;
   font: 750 13px/1 system-ui, sans-serif;
 }
 
 html[data-platform="desktop"] .app-window {
-  background: rgb(251 245 237 / .89);
-  border-color: #fff3e680;
+  background: rgb(246 248 251 / .89);
+  border-color: #ffffff80;
 }
 
 html[data-platform="desktop"] body[data-theme="dark"] .app-window {
-  background: rgb(41 34 29 / .88);
-  border-color: #f2cead33;
+  background: rgb(37 38 42 / .88);
+  border-color: #ffffff33;
 }
 
 .app-window.is-front .window-title { color: var(--accent); }
-body[data-theme="dark"] .spotlight-result.active { color: #322217; }
+body[data-theme="dark"] .spotlight-result.active { color: #152333; }
 .app-window .sidebar { overflow-y: auto; scrollbar-width: thin; }
 .sidebar-item-label { min-width: 0; }
 .sidebar button.active { background: var(--accent-soft); color: var(--accent); }

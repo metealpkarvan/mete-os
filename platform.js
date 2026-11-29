@@ -8,5 +8,5 @@
   }
   const phone = isPhone({userAgent:navigator.userAgent,mobile:navigator.userAgentData?.mobile});
   document.documentElement.dataset.platform = phone ? 'phone' : 'desktop';
-  document.getElementById('interface-style').href = phone ? 'style.css?v=20261129-workspace' : 'desktop.css?v=20261129-workspace';
+  document.getElementById('interface-style').href = phone ? 'style.css?v=20261129-steel' : 'desktop.css?v=20261129-steel';
 })();
